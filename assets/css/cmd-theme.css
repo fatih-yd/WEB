@@ -331,3 +331,4 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
 }
 .our-team2 .social-links li a:hover { color: var(--cmd-navy); background: #fff; }
 @media (prefers-reduced-motion: reduce) { .our-team2, .our-team2:hover { transition: none; transform: none; } }
+.team_page .row > div, .team_member .row > div { margin-bottom: 28px; }
