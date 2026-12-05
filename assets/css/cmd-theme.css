@@ -393,3 +393,19 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
 
 /* Etkinlik basliklari: Turkce buyuk/kucuk harf bozulmasin */
 .event-content h3, .event-content h3 a, .single_event_text_single h4, .event_info h3, .event_info h4 { text-transform: none; }
+
+/* Etkinlikler: daha koyu lacivert zemin, yumusak kose, hover'da one cikma */
+section.our-event, section.our-event:hover { background: var(--cmd-bg); }
+section.our-event .event-slide {
+  background: var(--cmd-card);
+  border: 1px solid var(--cmd-line);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+section.our-event .event-slide:hover {
+  transform: translateY(-8px);
+  border-color: var(--cmd-accent);
+  box-shadow: 0 16px 34px rgba(124, 58, 237, .28);
+}
+section.our-event .event-slide .event-img img { border-radius: 0; }
