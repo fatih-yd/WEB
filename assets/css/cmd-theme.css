@@ -378,3 +378,4 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
 .course-content h3 a:hover, .course-content2 h3 a:hover, .course-content3 h3 a:hover { color: var(--cmd-accent-light); }
 .subscribe__btn, .subscribe__input, .subscribe__input::placeholder, .footer_copyright a, .footer_copyright p { text-transform: none !important; }
 .course-list { justify-content: center; }
+#navigation.cmd-header #main-menu ul li ul { width: 250px; }
