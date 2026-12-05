@@ -62,3 +62,185 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 @media (prefers-reduced-motion: reduce) {
   .cmd-logo { transition: none; }
 }
+
+/* ================= Koyu lacivert sayfa zemini ================= */
+:root { --cmd-page: #0d1530; --cmd-card: #141d3f; --cmd-line: rgba(167,139,250,.18);
+        --cmd-text: #c5cde6; --cmd-head: #ffffff; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body, .top_header_banner { background-color: var(--cmd-page) !important; color: var(--cmd-text); }
+h1, h2, h3, h4, h5, h6 { color: var(--cmd-head); }
+p, li, span, label, small { color: var(--cmd-text); }
+a { color: var(--cmd-accent-light); }
+a:hover { color: #fff; }
+
+/* Bolum zeminleri seffaf: sayfa zemini gorunsun */
+.address_area,
+.bc_bg_two,
+.category_two_area,
+.contact_area,
+.faq_area,
+.gray_section,
+.part_bg,
+.si_bg,
+.testi_home_area { background-color: transparent !important; }
+/* Kart ve kutular */
+.accordion-body,
+.accordion-header,
+.accordion-item,
+.bc_three,
+.blog-page,
+.blog_search,
+.cat_list_two,
+.count_four,
+.count_one,
+.count_three,
+.count_two,
+.course-content3,
+.course-details-content,
+.course-hover,
+.course-item,
+.course-slide2,
+.es,
+.event-slide,
+.home_ps,
+.home_ps2,
+.home_si2,
+.instructor-item .instructor-content,
+.item-category,
+.login,
+.login_register,
+.our-event,
+.our-team .team-content,
+.ph_two,
+.pricing-area,
+.pricing_design .single-pricing,
+.product-grid .product-content,
+.register,
+.rs-slider,
+.sc_five,
+.sc_four,
+.sc_one,
+.sc_seven,
+.sc_six,
+.sc_three,
+.sc_two,
+.section-top-title ul,
+.share_sp ul li a,
+.sidebar-post,
+.single-counter,
+.single-pricing-card,
+.single-pricing-card .demo i,
+.single_address,
+.single_comment,
+.single_feature_one,
+.single_ins,
+.single_ins2,
+.single_tca img,
+.single_tp,
+.ss_eight,
+.ss_five,
+.ss_four,
+.ss_seven,
+.ss_six,
+.ss_three,
+.ss_two,
+.st_one,
+.st_three,
+.st_two,
+.tag a,
+.testimonial,
+.wc_year h3 { background-color: var(--cmd-card) !important; border-color: var(--cmd-line) !important; }
+.footer { background-color: var(--cmd-bg) !important; }
+input, textarea, select, .form-control { background-color: var(--cmd-card) !important; color: #fff !important; border-color: var(--cmd-line) !important; }
+::placeholder { color: #8c97b8; }
+
+/* ================= Ilerleme cubugu (neon beyaz) ================= */
+.cmd-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 4px; z-index: 3; pointer-events: none; }
+.cmd-progress span {
+  display: block; width: 100%; height: 100%;
+  transform: scaleX(0); transform-origin: left center;
+  background: #fff;
+  box-shadow: 0 0 6px #fff, 0 0 14px rgba(255, 255, 255, .85), 0 0 28px rgba(167, 139, 250, .7);
+  will-change: transform;
+}
+/* Mobilde de kayan header gorunsun (sablon gizliyordu) */
+@media only screen and (max-width: 960px) {
+  #navigation.navbar-fixed.cmd-header { display: block; }
+}
+/* Logo dikey ortalama */
+.cmd-header #main-menu .cmd-logo-item { display: flex; align-items: center; line-height: 0; height: 88px; }
+
+/* kart hover */
+.accordion-body:hover,
+.accordion-header:hover,
+.accordion-item:hover,
+.bc_three:hover,
+.blog-page:hover,
+.blog_search:hover,
+.cat_list_two:hover,
+.count_four:hover,
+.count_one:hover,
+.count_three:hover,
+.count_two:hover,
+.course-content3:hover,
+.course-details-content:hover,
+.course-hover:hover,
+.course-item:hover,
+.course-slide2:hover,
+.es:hover,
+.event-slide:hover,
+.home_ps:hover,
+.home_ps2:hover,
+.home_si2:hover,
+.instructor-item .instructor-content:hover,
+.item-category:hover,
+.login:hover,
+.login_register:hover,
+.our-event:hover,
+.our-team .team-content:hover,
+.ph_two:hover,
+.pricing-area:hover,
+.pricing_design .single-pricing:hover,
+.product-grid .product-content:hover,
+.register:hover,
+.rs-slider:hover,
+.sc_five:hover,
+.sc_four:hover,
+.sc_one:hover,
+.sc_seven:hover,
+.sc_six:hover,
+.sc_three:hover,
+.sc_two:hover,
+.section-top-title ul:hover,
+.share_sp ul li a:hover,
+.sidebar-post:hover,
+.single-counter:hover,
+.single-pricing-card:hover,
+.single-pricing-card .demo i:hover,
+.single_address:hover,
+.single_comment:hover,
+.single_feature_one:hover,
+.single_ins:hover,
+.single_ins2:hover,
+.single_tca img:hover,
+.single_tp:hover,
+.ss_eight:hover,
+.ss_five:hover,
+.ss_four:hover,
+.ss_seven:hover,
+.ss_six:hover,
+.ss_three:hover,
+.ss_two:hover,
+.st_one:hover,
+.st_three:hover,
+.st_two:hover,
+.tag a:hover,
+.testimonial:hover,
+.wc_year h3:hover { background-color: #1b2750 !important; }
+
+/* Kategori kartlari tek tonda */
+.single_tca, .sc_one, .sc_two, .sc_three, .sc_four, .sc_five, .sc_six, .sc_seven, .sc_eight { background-color: var(--cmd-card) !important; color: var(--cmd-text) !important; }
+.single_tca:hover { background-color: #1b2750 !important; }
+
+/* Kaydirinca header ekranin ustune yapissin (ilerleme cubugu onunla gelir) */
+#navigation.navbar-fixed.cmd-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 999; }
