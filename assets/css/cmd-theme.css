@@ -1,0 +1,64 @@
+/* CodeMasterDers (CMD) tema: siyaha yakin lacivert + mor vurgu */
+:root {
+  --cmd-bg: #070b16;
+  --cmd-navy: #0a0f1e;
+  --cmd-accent: #7c3aed;
+  --cmd-accent-light: #a78bfa;
+}
+
+/* ---- Header ---- */
+.top_header_banner { background: #eef0f8; }
+.cmd-header, #navigation.cmd-header {
+  position: relative;
+  background: var(--cmd-bg);
+  padding: 0;
+  overflow: visible;
+  border-bottom: 1px solid rgba(167, 139, 250, .25);
+}
+.cmd-code-bg {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  pointer-events: none;
+}
+.cmd-header .container { position: relative; z-index: 2; }
+.cmd-header #main-menu { width: 100%; }
+.cmd-header #main-menu > ul {
+  display: flex; align-items: center; justify-content: center;
+  margin: 0; padding: 0;
+}
+.cmd-header #main-menu > ul > li { line-height: 84px; padding: 0 14px; }
+.cmd-header #main-menu > ul > li > a { color: #fff; font-size: 15px; letter-spacing: .2px; }
+.cmd-header #main-menu > ul > li > a:hover,
+.cmd-header #main-menu > ul > li > a:focus { color: var(--cmd-accent-light); }
+.cmd-header #main-menu .cmd-logo-item { padding: 0 34px; }
+.cmd-logo { display: inline-block; line-height: 0; transition: transform .3s ease, filter .3s ease; }
+.cmd-logo img { height: 52px; width: auto; display: block; }
+.cmd-logo:hover, .cmd-logo:focus-visible {
+  transform: scale(1.06); filter: drop-shadow(0 0 12px rgba(167, 139, 250, .65));
+}
+.cmd-header .btn_two, .cmd-header .cmd-cta {
+  display: inline-block; line-height: 1; padding: 11px 20px; border-radius: 8px;
+  background: var(--cmd-accent); color: #fff !important; font-weight: 600; font-size: 14px;
+  transition: background .3s ease, transform .3s ease;
+}
+.cmd-header .cmd-cta:hover { background: var(--cmd-accent-light); color: var(--cmd-navy) !important; transform: translateY(-2px); }
+.cmd-logo-mobile { display: none; }
+
+/* Sabitlenen (scroll) header de koyu kalsin */
+#navigation.navbar-fixed.cmd-header { background: var(--cmd-bg) !important; box-shadow: 0 8px 24px rgba(0, 0, 0, .35); }
+
+/* Klavye odagi gorunur olsun (erisilebilirlik) */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 3px solid var(--cmd-accent-light); outline-offset: 2px;
+}
+
+/* Mobil: logo ortada, hamburger menu */
+@media only screen and (max-width: 960px) {
+  .cmd-header #main-menu { display: none; }
+  .cmd-header { padding: 14px 0; }
+  .cmd-logo-mobile { display: block; text-align: center; }
+  .cmd-logo-mobile img { height: 44px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cmd-logo { transition: none; }
+}

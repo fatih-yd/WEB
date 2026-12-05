@@ -32,7 +32,8 @@
 		<!-- animate CSS -->
 		<link rel="stylesheet" href="assets/css/animate.css">			
 		<!-- Style CSS -->					
-		<link rel="stylesheet" href="assets/css/style.css" />				
+		<link rel="stylesheet" href="assets/css/style.css" />
+		<link rel="stylesheet" href="assets/css/cmd-theme.css">				
 		<!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
 		<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
 		<!--[if lt IE 9]>
@@ -50,167 +51,58 @@
 
 	<!-- START TOP HEADER CLASS -->
 	<div class="top_header_banner">	
-		<!-- START LOGO WITH CONTACT -->
-		<section class="logo-contact">
+		<!-- START NAVBAR -->
+		<div id="navigation" class="navbar-light site-navigation cmd-header">
+			<canvas class="cmd-code-bg" aria-hidden="true"></canvas>
 			<div class="container">
-				<div class="row">
-					<div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
-						<div class="single-top-contact">
-							<i class="ti-mobile"></i>
-							<h4><a href="tel:+4857548854826">+ 485 7548 8546</a></h4>
-						</div>
-					</div><!--- END COL -->	
-					<div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
-						<div class="single-top-contact">							
-							<i class="ti-email"></i>
-							<h4><a href="mailto:example@gmail.com">example@mail.com</a></h4>	
-						</div>
-					</div><!--- END COL -->	
-					<div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
-						<div class="single-top-contact">
-							<i class="ti-alarm-clock"></i>
-							<h4>Mon to sat Open: 9am - 6pm</h4>
-						</div>
-					</div><!--- END COL -->	
-					<div class="col-lg-3 col-md-4 col-sm-6 col-xs-12">
-						<div class="top_social_profile">
+				<a class="cmd-logo cmd-logo-mobile" href="index.html" aria-label="CodeMasterDers ana sayfa"><img src="assets/images/cmd-logo.svg" alt="CMD CodeMasterDers"></a>
+				<nav id="main-menu" aria-label="Ana menü">
+					<ul>
+						<li><a href="index.html">Ana Sayfa</a></li>
+						<li><a href="about.html">Hakkımızda</a></li>
+						<li class="menu-item-has-children"><a href="course.html">Kurslarımız</a>
 							<ul>
-								<li><a href="#" class="top_f_facebook"><i class="fa-brands fa-facebook"></i></a></li>
-								<li><a href="#" class="top_f_twitter"><i class="fa-brands fa-square-x-twitter"></i></a></li>
-								<li><a href="#" class="top_f_instagram"><i class="fa-brands fa-instagram"></i></a></li>
-								<li><a href="#" class="top_f_linkedin"><i class="fa-brands fa-linkedin-in"></i></a></li>
-							</ul>
-						</div>
-					</div><!--- END COL -->						
-				</div><!--- END ROW -->
-			</div><!--- END CONTAINER -->
-		</section>
-		<!-- END LOGO WITH CONTACT -->
-		
-		<!-- START NAVBAR -->  
-		<div id="navigation" class="navbar-light bg-faded site-navigation">
-			<div class="container">
-				<div class="row">
-					<div class="col-20 align-self-center">
-						<div class="site-logo">
-							<a href="index.html"><img src="assets/images/all-img/logo.png" alt=""></a>          				
-						</div>
-					</div><!--- END Col -->
-					
-					<div class="col-60 d-flex">
-						<nav id="main-menu">
-							<ul>
-								<li class="menu-item-has-children"><a href="#">Home</a>
-									<ul>										
-										<li><a href="index.html">Home One</a></li>
-										<li><a href="index2.html">Home Two</a></li>
-									</ul>
-								</li>
-								<li><a href="about.html">About</a></li>				  				  
-								<li class="menu-item-has-children"><a href="course.html">Course</a>
-									<ul>										
-										<li><a href="course.html">Course One</a></li>
-										<li><a href="course2.html">Course Two</a></li>
-										<li><a href="course3.html">Course Three</a></li>
-										<li><a href="single_course.html">Course Details</a></li>
-									</ul>
-								</li>								
-								<li class="menu-item-has-children"><a href="#">Pages</a>
-									<ul>										
-										<li><a href="team.html">Instructor</a></li>
-										<li><a href="team-details.html">Instructor Details</a></li>
-										<li><a href="event.html">Event</a></li>
-										<li><a href="event_single.html">Single Event</a></li>
-										<li><a href="pricing.html">Pricing Plan</a></li>
-										<li><a href="faq.html">Faq Page</a></li>			
-										<li><a href="login.html">Login Page</a></li>				
-										<li><a href="register.html">Register</a></li>				
-										<li><a href="error.html">404</a></li>				
-									</ul>
-								</li>							
-								<li class="menu-item-has-children"><a href="#">Shop</a>
-									<ul>										
-										<li><a href="shop.html">Shop</a></li>
-										<li><a href="single_shop.html">Single Shop</a></li>
-										<li><a href="cart.html">Cart</a></li>
-										<li><a href="checkout.html">Checkout</a></li>			
-									</ul>
-								</li>							
-								<li class="menu-item-has-children"><a href="blog.html">Blog</a>
-									<ul>										
-										<li><a href="blog.html">Blog</a></li>
-										<li><a href="blog_single.html">Blog Details</a></li>
-									</ul>
-								</li>							  
-								<li><a href="contact.html">Contact</a></li>
-							</ul>
-						</nav>
-					</div><!--- END Col -->
-					
-					<div class="col-30 d-none d-xl-block text-end align-self-center">
-						<div class="home_lc">
-							<a href="#" class="hlc">
-							  <i class="fa-regular fa-heart"></i>
-							  <span class="gactive">0</span>
-						   </a>
-							<a href="#" class="hlc">
-							  <i class="fa-solid fa-cart-shopping"></i>
-							  <span class="gactive">2</span>
-						   </a>
-						</div>
-						<div class="call_to_action">
-							<a class="btn_two" href="register.html">Login / Register</a>
-						</div><!--- END SOCIAL PROFILE -->					
-					</div><!--- END Col -->
-					
-					<ul class="mobile_menu">						
-						<li><a href="#">Home</a>
-							<ul class="sub-menu">										
-								<li><a href="index.html">Home One</a></li>
-								<li><a href="index2.html">Home Two</a></li>						
-							</ul>
-						</li>	
-						<li><a href="about.html">About</a></li>						
-						<li><a href="#">Course</a>
-							<ul class="sub-menu">										
-								<li><a href="course.html">Course One</a></li>
-								<li><a href="course2.html">Course Two</a></li>
-								<li><a href="course3.html">Course Three</a></li>
-								<li><a href="single_course.html">Course Details</a></li>									
+								<li><a href="course.html">Web Geliştirme</a></li>
+								<li><a href="course2.html">Python ve Veri</a></li>
+								<li><a href="course3.html">Mobil Uygulama</a></li>
 							</ul>
 						</li>
-						<li><a href="#">Pages</a>
-							<ul class="sub-menu">									
-								<li><a href="team.html">Instructor</a></li>
-								<li><a href="team-details.html">Instructor Details</a></li>
-								<li><a href="event.html">Event</a></li>
-								<li><a href="event_single.html">Single Event</a></li>
-								<li><a href="pricing.html">Pricing Plan</a></li>
-								<li><a href="faq.html">Faq Page</a></li>			
-								<li><a href="login.html">Login Page</a></li>				
-								<li><a href="register.html">Register</a></li>				
-								<li><a href="error.html">404</a></li>						
+						<li class="cmd-logo-item"><a class="cmd-logo" href="index.html" aria-label="CodeMasterDers ana sayfa"><img src="assets/images/cmd-logo.svg" alt="CMD CodeMasterDers"></a></li>
+						<li class="menu-item-has-children"><a href="team.html">Birimlerimiz</a>
+							<ul>
+								<li><a href="team.html">Eğitmenler</a></li>
+								<li><a href="event.html">Etkinlikler</a></li>
+								<li><a href="faq.html">Sık Sorulan Sorular</a></li>
 							</ul>
 						</li>
-						<li><a href="#">Shop</a>
-							<ul class="sub-menu">									
-								<li><a href="shop.html">Shop</a></li>
-								<li><a href="single_shop.html">Single Shop</a></li>
-								<li><a href="cart.html">Cart</a></li>
-								<li><a href="checkout.html">Checkout</a></li>						
-							</ul>
-						</li>			
-						<li><a href="blog.html">Blog</a>
-							<ul class="sub-menu">										
-								<li><a href="blog.html">Blog</a></li>
-								<li><a href="blog_single.html">Blog Details</a></li>
-							</ul>
-						</li>						
-						<li><a href="contact.html">Contact</a></li>
-					</ul>			
-				</div><!--- END ROW -->
-			</div><!--- END CONTAINER -->
-		</div> 	  
+						<li><a href="blog.html">Duyurular</a></li>
+						<li><a href="contact.html">İletişim</a></li>
+						<li><a class="cmd-cta" href="register.html">Kayıt Ol</a></li>
+					</ul>
+				</nav>
+				<ul class="mobile_menu">
+					<li><a href="index.html">Ana Sayfa</a></li>
+					<li><a href="about.html">Hakkımızda</a></li>
+					<li><a href="#">Kurslarımız</a>
+						<ul class="sub-menu">
+							<li><a href="course.html">Web Geliştirme</a></li>
+							<li><a href="course2.html">Python ve Veri</a></li>
+							<li><a href="course3.html">Mobil Uygulama</a></li>
+						</ul>
+					</li>
+					<li><a href="#">Birimlerimiz</a>
+						<ul class="sub-menu">
+							<li><a href="team.html">Eğitmenler</a></li>
+							<li><a href="event.html">Etkinlikler</a></li>
+							<li><a href="faq.html">Sık Sorulan Sorular</a></li>
+						</ul>
+					</li>
+					<li><a href="blog.html">Duyurular</a></li>
+					<li><a href="contact.html">İletişim</a></li>
+					<li><a href="register.html">Kayıt Ol</a></li>
+				</ul>
+			</div>
+		</div>
 		<!-- END NAVBAR -->	
 							
 		<!-- START SECTION TOP -->
@@ -401,5 +293,6 @@
 		<script src="assets/js/wow.min.js"></script>				
 	<!-- scripts js -->	
 		<script src="assets/js/scripts.js"></script>				
+	<script src="assets/js/cmd-code-bg.js"></script>
 </body>
 </html>
