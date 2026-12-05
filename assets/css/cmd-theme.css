@@ -370,3 +370,11 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
 /* Turkce buyuk/kucuk harf bozulmasin ("Ve" -> "ve") */
 .footer .single_footer ul li a, #main-menu ul li a, #main-menu ul li ul li a, .cmd-header a { text-transform: none !important; }
 .cmd-footer-logo .cmd-logo-text { align-items: flex-start; }
+
+/* Kurs kartlari: Turkce yazim bozulmasin, basliklar okunakli */
+.course-content h3, .course-content h3 a, .course-content2 h3, .course-content2 h3 a, .course-content3 h3, .course-content3 h3 a,
+.c_btn2, .c_btn3, .ccategory a, .chover_content h3 a { text-transform: none !important; }
+.course-content h3 a, .course-content2 h3 a, .course-content3 h3 a { color: #fff; }
+.course-content h3 a:hover, .course-content2 h3 a:hover, .course-content3 h3 a:hover { color: var(--cmd-accent-light); }
+.subscribe__btn, .subscribe__input, .subscribe__input::placeholder, .footer_copyright a, .footer_copyright p { text-transform: none !important; }
+.course-list { justify-content: center; }
