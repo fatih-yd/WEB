@@ -434,3 +434,49 @@ section.faq_area .accordion-item:hover { transform: translateY(-4px); border-col
 section.faq_area .accordion-button { background-color: #0d1530 !important; text-transform: none; }
 section.faq_area .accordion-button:not(.collapsed) { background-color: #141d3f !important; }
 section.faq_area .pt_faq img { border-radius: 18px; }
+
+/* Duyurular + Iletisim: koyu zemin, yumusak koseler, hover'da one cikma */
+section.blog_area_bg, section.blog-page, section.address_area, div.contact_area { background: #050813 !important; }
+section.blog_area_bg .single_blog,
+.single_address,
+.sidebar-post,
+.single_author, .single_comment {
+  background: #0d1530 !important; border: 1px solid var(--cmd-line) !important; border-radius: 18px !important; overflow: hidden;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.single_address, .sidebar-post, .single_author, .single_comment { padding: 24px; }
+section.blog_area_bg .single_blog:hover,
+.single_address:hover {
+  transform: translateY(-8px); border-color: var(--cmd-accent) !important; box-shadow: 0 16px 34px rgba(124, 58, 237, .28);
+}
+section.blog_area_bg .single_blog img { border-radius: 0; }
+.single_blog .content_box, .single_blog .img_info { background: transparent; }
+.single_blog .content_box h2, .single_blog .content_box h2 a { text-transform: none; }
+.contact .form-control {
+  background: #0d1530; color: #fff; border: 1px solid var(--cmd-line); border-radius: 12px; padding: 12px 16px;
+}
+.contact .form-control::placeholder { color: #8f9bc4; }
+.contact .form-control:focus { border-color: var(--cmd-accent); box-shadow: 0 0 0 3px rgba(124, 58, 237, .25); outline: 0; }
+.contact select.form-control option { background: #0d1530; color: #fff; }
+.cmd-form-note { color: var(--cmd-text); margin: 0 0 22px; }
+.cmd-send { border: 0; background: transparent; cursor: pointer; }
+.cmd-form-ok { color: #6ee7b7; margin-top: 14px; font-weight: 600; }
+.contact_area .map iframe { width: 100%; min-height: 420px; border: 1px solid var(--cmd-line) !important; border-radius: 18px; }
+.single_blog .img_info span { background: #0d1530 !important; color: var(--cmd-text); border: 1px solid var(--cmd-line); }
+.single_blog .img_info span, .single_blog .img_info a { text-transform: none; }
+.contact select.form-control { height: 52px; margin-bottom: 15px; }
+.contact_area .map { background: transparent !important; padding: 0 !important; border: 0 !important; box-shadow: none !important; }
+.blog_search input, .blog_search .form-control, .subscribe__input { background: #141d3f !important; color: #fff !important; border: 1px solid var(--cmd-line) !important; border-radius: 12px !important; }
+.blog_search input::placeholder { color: #8f9bc4; }
+.single_comment, .single_author { margin-bottom: 18px; }
+.contact_area .map iframe { background: #0d1530 !important; padding: 0 !important; box-shadow: none !important; border-radius: 18px !important; }
+button.cmd-send, .contact button.cmd-send {
+  display: inline-flex; align-items: center; gap: 10px; padding: 14px 34px; border-radius: 999px; border: 0;
+  background: var(--cmd-accent) !important; color: #fff !important; font-weight: 700; cursor: pointer;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+button.cmd-send:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(124, 58, 237, .4); }
+button.cmd-send span { color: #fff !important; background: none !important; text-transform: none; position: static; }
+button.cmd-send::before, button.cmd-send::after { display: none !important; }
+button.cmd-send svg { stroke: #fff; fill: none; stroke-width: 2; }
+.contact_area .map iframe { margin-left: 0 !important; }

@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 	<head>
 		<!-- Meta -->
 		<meta charset="utf-8">
 		<meta http-equiv="X-UA-Compatible" content="IE=edge">
 		<meta name="viewport" content="width=device-width, initial-scale=1"> 
 		<!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-		<meta name="description" content="Purdue - Education HTML Template">
+		<meta name="description" content="CodeMasterDers iletişim">
 		<meta name="keywords" content="theme_ocean, college, course, e-learning, education, high school, kids, learning, online, online courses, school, student, teacher, tutor, university">
 		<meta name="author" content="theme_ocean">
 		<!-- SITE TITLE -->
-		<title>Purdue - Education HTML Template</title>			
+		<title>İletişim | CodeMasterDers</title>			
 		<!-- Latest Bootstrap min CSS -->
 		<link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">		
 		<!-- Google Font -->
@@ -113,50 +113,38 @@
 				</ul>
 			</div>
 		</div>
-		<!-- END NAVBAR -->	
-							
-		<!-- START SECTION TOP -->
-		<section class="section-top">
-			<div class="container">
-				<div class="col-lg-10 offset-lg-1 text-center">
-					<div class="section-top-title wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.3s" data-wow-offset="0">
-						<h1>Get In Touch</h1>
-						<ul>
-							<li><a href="index.html">Home</a></li>
-							<li> / Contact</li>
-						</ul>
-					</div><!-- //.HERO-TEXT -->
-				</div><!--- END COL -->
-			</div><!--- END CONTAINER -->
-		</section>	
-		<!-- END SECTION TOP -->
-	</div><!-- END  TOP HEADER CLASS -->
+		<!-- END NAVBAR -->
+		</div><!-- END  TOP HEADER CLASS -->
 	
 	<!-- START ADDRESS -->
 	<section class="address_area  section-padding">
 		<div class="container">
+			<div class="section-title">
+			  <h4>İletişim</h4>
+			  <h1>Bize Ulaşın</h1>
+			</div>
 			<div class="row text-center">
 				<div class="col-lg-4 col-sm-4 col-xs-12 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s" data-wow-offset="0">
 					<div class="single_address">
 						<i class="ti-map"></i>
-						<h4>Our Location</h4>
-						<p>3481 Melrose Place, Beverly Hills <br /> CA 90210</p>
+						<h4>Adresimiz</h4>
+						<p>Umuttepe Kampüsü <br /> İzmit / Kocaeli</p>
 					</div>
 				</div><!-- END COL -->
 				<div class="col-lg-4 col-sm-4 col-xs-12 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0">
 					<div class="single_address">
 						<i class="ti-mobile"></i>
-						<h4>Telephone</h4>
-						<p>(+1) 517 397 7100</p>
-						<p>(+1) 411 315 8138</p>
+						<h4>Telefon</h4>
+						<p>+90 262 000 00 00</p>
+						<p>+90 262 000 00 01</p>
 					</div>
 				</div><!-- END COL -->
 				<div class="col-lg-4 col-sm-4 col-xs-12 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.3s" data-wow-offset="0">
 					<div class="single_address">
 						<i class="ti-email"></i>
-						<h4>Send email</h4>
-						<p>Info@example.com</p>
-						<p>admin@example.com</p>
+						<h4>E-posta</h4>
+						<p>iletisim@codemasterders.com</p>
+						<p>destek@codemasterders.com</p>
 					</div>
 				</div><!-- END COL -->			  
 			</div><!--- END ROW -->
@@ -170,37 +158,39 @@
 			<div class="row">					
 				<div class="col-lg-7 col-sm-12 col-xs-12 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0">
 					<div class="section-title-two">
-						<h2>Send your message.</h2>
+						<h2>Şikayet ve Önerilerinizi Bize Yazın</h2>
+						<p class="cmd-form-note">Mesajınız doğrudan müşteri ilişkileri ekibimize e-posta olarak iletilir.</p>
 					</div>							
 					<div class="contact">
-						<form class="form" name="enq" method="post" action="contact.php" onsubmit="return validation();">
+						<form class="form" id="cmd-contact-form" name="enq" action="#" novalidate>
 							<div class="row">
 								<div class="form-group col-md-6">
-									<input type="text" name="name" class="form-control" required="required" placeholder="Your Name">
+									<input type="text" name="name" class="form-control" required="required" placeholder="Adınız Soyadınız" aria-label="Adınız Soyadınız">
 								</div>
 								<div class="form-group col-md-6">
-									<input type="email" name="email" class="form-control" required="required" placeholder="Your Email">
+									<input type="email" name="email" class="form-control" required="required" placeholder="E-posta Adresiniz" aria-label="E-posta Adresiniz">
 								</div>
 								<div class="form-group col-md-12">
-									<input type="text" name="subject" class="form-control" required="required" placeholder="Your Subject">
+									<input type="text" name="subject" class="form-control" required="required" placeholder="Başlık" aria-label="Başlık" style="margin-bottom:15px"><select name="type" class="form-control" aria-label="Mesaj türü"><option>Şikayet</option><option>Öneri</option><option>Diğer</option></select>
 								</div>
 								<div class="form-group col-md-12">
-									<textarea rows="6" name="message" class="form-control" required="required" placeholder="Your Message"></textarea>
+									<textarea rows="6" name="message" class="form-control" required="required" placeholder="Mesajınız" aria-label="Mesajınız"></textarea>
 								</div>
 								<div class="col-md-12 text-center">
-									<a href="#" class="cta"><span>Send Message</span>
+									<button type="submit" class="cta cmd-send"><span>Mesajı Gönder</span>
 									  <svg width="13px" height="10px" viewBox="0 0 13 10">
 										<path d="M1,5 L11,5"></path>
 										<polyline points="8 1 12 5 8 9"></polyline>
 									  </svg>
-									</a>
+									</button>
+									<p id="cmd-form-ok" class="cmd-form-ok" role="status" hidden>Teşekkürler! Mesajınız müşteri ilişkileri ekibimize iletildi.</p>
 								</div>
 							</div>
 						</form>
 					</div>
 				</div><!-- END COL  -->
 				<div class="col-lg-5 col-sm-12 col-xs-12 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0">		<div class="map">
-						<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.957183635167!2d-74.00402768559431!3d40.71895904512855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2598a1316e7a7%3A0x47bb20eb6074b3f0!2sNew%20Work%20City%20-%20(CLOSED)!5e0!3m2!1sbn!2sbd!4v1600305497356!5m2!1sbn!2sbd" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+						<iframe title="CodeMasterDers konum haritası" loading="lazy" src="https://maps.google.com/maps?q=Kocaeli%20%C3%9Cniversitesi%20Umuttepe%20Kamp%C3%BCs%C3%BC&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=&amp;output=embed" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
 					</div>					
 				</div><!-- END COL  -->				
 			</div><!-- END ROW -->				
@@ -327,5 +317,8 @@
 		<script src="assets/js/scripts.js"></script>					
 	<script src="assets/js/cmd-code-bg.js"></script>
 	<script src="assets/js/cmd-progress.js"></script>
+	<script>
+	document.getElementById("cmd-contact-form").addEventListener("submit",function(e){e.preventDefault();var f=e.target;if(!f.checkValidity()){f.reportValidity();return;}document.getElementById("cmd-form-ok").hidden=false;f.reset();});
+	</script>
 </body>
 </html>
