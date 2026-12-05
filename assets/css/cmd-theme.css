@@ -298,3 +298,19 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
   .cmd-header #main-menu { display: none; }
 }
 #sm_menu_ham span { background: var(--cmd-accent-light) !important; }
+
+/* ---- Alt sayfa ust banner: lacivert ---- */
+.section-top { background: linear-gradient(135deg, #070b16 0%, #101a3a 100%) !important; border-bottom: 1px solid var(--cmd-line); }
+.section-top-title h1 { color: #fff; }
+.section-top-title ul { background: var(--cmd-card); border: 1px solid var(--cmd-line); }
+.section-top-title ul li { color: var(--cmd-text) !important; }
+.section-top-title ul li a { color: var(--cmd-accent-light) !important; }
+.section-top-title ul li a:hover { color: #fff !important; }
+
+/* ---- Egitmenler: yumusak koseli kutular ---- */
+.our-team2 { border-radius: 18px; overflow: hidden; }
+.our-team2 .team-content2 img { border-radius: 12px; }
+.our-team2 .team-prof h3 { color: #fff; }
+.our-team2 .team-prof span { color: var(--cmd-text); }
+.team_page { padding-top: 90px; }
+.our-team2 .team-content2 img { width: 100%; height: 330px; object-fit: cover; }
