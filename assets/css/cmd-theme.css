@@ -412,3 +412,25 @@ section.our-event .event-slide .event-img img { border-radius: 0; }
 
 section.our-event .event-slide .event-content { border: 0; }
 section.our-event .event-slide { background: #0d1530 !important; }
+
+/* SSS: koyu zemin, yumusak koseler, hover'da one cikma */
+section.faq_area, section.faq_area:hover { background: #050813 !important; }
+section.faq_area .accordion-item {
+  background: #0d1530 !important; border: 1px solid var(--cmd-line) !important; border-radius: 14px !important;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+section.faq_area .accordion-item:hover { transform: translateY(-4px); border-color: var(--cmd-accent) !important; box-shadow: 0 12px 28px rgba(124, 58, 237, .25); }
+section.faq_area .accordion-button { background-color: #0d1530 !important; text-transform: none; }
+section.faq_area .accordion-button:not(.collapsed) { background-color: #141d3f !important; }
+section.faq_area .pt_faq img { border-radius: 18px; }
+
+/* SSS: koyu zemin, yumusak koseler, hover'da one cikma */
+section.faq_area, section.faq_area:hover { background: #050813 !important; }
+section.faq_area .accordion-item {
+  background: #0d1530 !important; border: 1px solid var(--cmd-line) !important; border-radius: 14px !important;
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+section.faq_area .accordion-item:hover { transform: translateY(-4px); border-color: var(--cmd-accent) !important; box-shadow: 0 12px 28px rgba(124, 58, 237, .25); }
+section.faq_area .accordion-button { background-color: #0d1530 !important; text-transform: none; }
+section.faq_area .accordion-button:not(.collapsed) { background-color: #141d3f !important; }
+section.faq_area .pt_faq img { border-radius: 18px; }
