@@ -390,3 +390,6 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
 .cmd-filter button span { margin-left: 6px; font-size: 12px; opacity: .75; }
 .cmd-filter button:hover { border-color: var(--cmd-accent); color: #fff; transform: translateY(-2px); }
 .cmd-filter button.active { background: var(--cmd-accent); border-color: var(--cmd-accent); color: #fff; }
+
+/* Etkinlik basliklari: Turkce buyuk/kucuk harf bozulmasin */
+.event-content h3, .event-content h3 a, .single_event_text_single h4, .event_info h3, .event_info h4 { text-transform: none; }
