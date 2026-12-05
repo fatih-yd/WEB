@@ -379,3 +379,14 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
 .subscribe__btn, .subscribe__input, .subscribe__input::placeholder, .footer_copyright a, .footer_copyright p { text-transform: none !important; }
 .course-list { justify-content: center; }
 #navigation.cmd-header #main-menu ul li ul { width: 250px; }
+
+/* Kurs filtre dugmeleri */
+.cmd-filter { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 36px; }
+.cmd-filter button {
+  background: var(--cmd-card); color: var(--cmd-text); border: 1px solid var(--cmd-line);
+  padding: 10px 18px; border-radius: 999px; font-weight: 600; font-size: 15px; cursor: pointer;
+  transition: background .25s ease, color .25s ease, border-color .25s ease, transform .25s ease;
+}
+.cmd-filter button span { margin-left: 6px; font-size: 12px; opacity: .75; }
+.cmd-filter button:hover { border-color: var(--cmd-accent); color: #fff; transform: translateY(-2px); }
+.cmd-filter button.active { background: var(--cmd-accent); border-color: var(--cmd-accent); color: #fff; }
