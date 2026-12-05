@@ -293,7 +293,6 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
   font-size: 10px; letter-spacing: 3.5px; text-transform: uppercase; color: #c5cde6;
 }
 .cmd-logo-mobile .cmd-logo-text b { font-size: 20px; letter-spacing: 4px; padding: 6px 6px 6px 10px; }
-.cmd-logo-mobile .cmd-logo-text i { font-size: 22px; }
 
 @media only screen and (max-width: 960px) {
   .cmd-header #main-menu { display: none; }
