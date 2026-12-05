@@ -244,3 +244,40 @@ input, textarea, select, .form-control { background-color: var(--cmd-card) !impo
 
 /* Kaydirinca header ekranin ustune yapissin (ilerleme cubugu onunla gelir) */
 #navigation.navbar-fixed.cmd-header { position: fixed; top: 0; left: 0; width: 100%; z-index: 999; }
+
+/* Acilir alt menuler: koyu lacivert zemin, acik yazi */
+#navigation.cmd-header #main-menu ul li ul,
+#navigation.cmd-header #main-menu ul li ul li ul {
+  background: #0d1530;
+  border: 1px solid rgba(167, 139, 250, .25);
+  border-top: 2px solid var(--cmd-accent);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, .45);
+  border-radius: 0 0 10px 10px;
+  overflow: hidden;
+}
+#navigation.cmd-header #main-menu ul li ul li a,
+#navigation.navbar-fixed.cmd-header #main-menu ul li li a {
+  color: #e6e9f5;
+  border-bottom: 1px solid rgba(167, 139, 250, .12);
+  line-height: 24px;
+}
+#navigation.cmd-header #main-menu ul li ul li:last-child a { border-bottom: 0; }
+#navigation.cmd-header #main-menu ul li ul li a:hover,
+#navigation.cmd-header #main-menu ul li ul li a:focus {
+  color: #fff;
+  background-color: var(--cmd-accent);
+}
+#navigation.cmd-header #main-menu .menu-item-has-children::after { color: var(--cmd-accent-light); }
+
+/* Logo: Orbitron, harfler arasi bosluklu */
+.cmd-logo-text {
+  display: inline-block;
+  font-family: 'Orbitron', 'Consolas', monospace;
+  font-weight: 800; font-size: 28px; line-height: 1;
+  letter-spacing: 6px; padding: 10px 14px 10px 20px;
+  color: #fff; background: var(--cmd-navy);
+  border: 2.5px solid var(--cmd-accent); border-radius: 12px;
+  white-space: nowrap;
+}
+.cmd-logo-text i { font-style: normal; color: var(--cmd-accent-light); letter-spacing: 2px; }
+.cmd-logo-mobile .cmd-logo-text { font-size: 22px; letter-spacing: 4px; padding: 7px 10px 7px 14px; }
