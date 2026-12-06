@@ -638,3 +638,8 @@ section.cmd-st, section.cmd-st:hover { background: #050813 !important; }
 .cmd-st-data table { width: 100%; margin-top: 10px; border-collapse: collapse; }
 .cmd-st-data th, .cmd-st-data td { padding: 6px 10px; border-bottom: 1px solid var(--cmd-line); text-align: left; }
 .cmd-st-note { margin-top: 26px; text-align: center; color: #8f9bc4; font-size: 14px; }
+
+/* Ana sayfa: acik kalan bolumler koyu olsun */
+section.insfreecourse, section.insfreecourse:hover { background: #050813 !important; }
+section.insfreecourse .single_ins { border: 1px solid var(--cmd-line); border-radius: 20px; transition: transform .3s, box-shadow .3s, border-color .3s; }
+section.insfreecourse .single_ins:hover { transform: translateY(-8px); border-color: var(--cmd-accent); box-shadow: 0 16px 34px rgba(124, 58, 237, .28); }
