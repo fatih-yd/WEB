@@ -591,3 +591,31 @@ section.cmd-ann-area, section.cmd-ann-area:hover { background: #050813 !importan
 .cmd-ann-files i { color: var(--cmd-accent-light); }
 @media (max-width: 767px) { .cmd-ann { flex-wrap: wrap; } .cmd-ann-btn { width: 100%; text-align: center; } }
 .cmd-more { padding: 14px 40px; font-size: 16px; }
+
+/* Misyon-Vizyon */
+section.cmd-mv, section.cmd-mv:hover { background: #050813 !important; }
+.top_header_banner:has(+ .cmd-mv) { background-color: #050813 !important; }
+.cmd-mv-card { height: 100%; background: #0d1530; border: 1px solid var(--cmd-line); border-radius: 20px; padding: 34px; transition: transform .3s, box-shadow .3s, border-color .3s; }
+.cmd-mv-card:hover, .cmd-mv-val:hover { transform: translateY(-8px); border-color: var(--cmd-accent); box-shadow: 0 16px 34px rgba(124, 58, 237, .28); }
+.cmd-mv-icon { width: 64px; height: 64px; border-radius: 18px; background: var(--cmd-accent); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 28px; margin-bottom: 18px; }
+.cmd-mv-card h2 { color: #fff; margin-bottom: 12px; text-transform: none; }
+.cmd-mv-card p { color: var(--cmd-text); }
+.cmd-mv-card ul { list-style: none; padding: 0; margin: 18px 0 0; color: var(--cmd-text); }
+.cmd-mv-card li { display: flex; gap: 10px; margin-bottom: 8px; }
+.cmd-mv-card .ti-check { color: var(--cmd-accent-light); margin-top: 4px; }
+.cmd-mv-values-title { margin-top: 70px; }
+.cmd-mv-val { height: 100%; text-align: center; background: #0d1530; border: 1px solid var(--cmd-line); border-radius: 18px; padding: 28px 20px; transition: transform .3s, box-shadow .3s, border-color .3s; }
+.cmd-mv-val i { font-size: 30px; color: var(--cmd-accent-light); margin-bottom: 14px; }
+.cmd-mv-val h3 { color: #fff; font-size: 19px; text-transform: none; }
+.cmd-mv-val p { color: var(--cmd-text); margin: 0; }
+
+/* Menu: 4 oge sigsin, yazilar alt satira inmesin */
+#navigation.cmd-header #main-menu ul li a { white-space: nowrap; }
+@media (min-width: 961px) and (max-width: 1280px) {
+  #navigation.cmd-header #main-menu > ul > li > a { font-size: 14px; padding-left: 8px !important; padding-right: 8px !important; }
+  #navigation.cmd-header #main-menu .cmd-logo-item { padding: 0 6px; }
+}
+@media (min-width: 961px) and (max-width: 1280px) {
+  #navigation.cmd-header #main-menu > ul > li { padding: 0 5px; }
+  #navigation.cmd-header #main-menu > ul > li > a { padding-left: 4px !important; padding-right: 4px !important; font-size: 13.5px; }
+}
