@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 	<head>
 		<!-- Meta -->
 		<meta charset="utf-8">
 		<meta http-equiv="X-UA-Compatible" content="IE=edge">
 		<meta name="viewport" content="width=device-width, initial-scale=1"> 
 		<!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-		<meta name="description" content="Purdue - Education HTML Template">
+		<meta name="description" content="Giriş Yap | CodeMasterDers">
 		<meta name="keywords" content="theme_ocean, college, course, e-learning, education, high school, kids, learning, online, online courses, school, student, teacher, tutor, university">
 		<meta name="author" content="theme_ocean">
 		<!-- SITE TITLE -->
@@ -119,21 +119,6 @@
 		</div>
 		<!-- END NAVBAR -->	
 							
-		<!-- START SECTION TOP -->
-		<section class="section-top">
-			<div class="container">
-				<div class="col-lg-10 offset-lg-1 text-center">
-					<div class="section-top-title wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.3s" data-wow-offset="0">
-						<h1>Login Page</h1>
-						<ul>
-							<li><a href="index.html">Home</a></li>
-							<li> / Login Page</li>
-						</ul>
-					</div><!-- //.HERO-TEXT -->
-				</div><!--- END COL -->
-			</div><!--- END CONTAINER -->
-		</section>	
-		<!-- END SECTION TOP -->
 		</div><!-- END  TOP HEADER CLASS -->
 
 	<!-- START LOGIN -->
@@ -142,19 +127,23 @@
 			<div class="row">				
 				<div class="col-lg-6 offset-lg-3 col-xs-12">
 					<div class="login">
-						<h4 class="login_register_title">Already a member? Sign in:</h4>
-						<div class="form-group">
-							<label for="">Username</label>
-							<input type="text" id="contact-name" class=" form-control requiredField input-label" name="name">
-						</div>
-						<div class="form-group">
-							<label for="">Password</label>
-							<input type="password" id="contact-email" class="form-control requiredField input-label" name="password" >
-						</div>
-						<div class="form-group col-lg-12">
-							<button class="btn_one" type="submit" name="submit">Login</button>
-						</div>
-						<p>Don't have an account? <a href="register.html">Register Now</a></p>
+						<h4 class="login_register_title">Hesabına Giriş Yap</h4>
+						<p class="cmd-reg-sub">Kaldığın yerden öğrenmeye devam et.</p>
+						<form id="cmdLoginForm" novalidate>
+							<div class="form-group">
+								<label for="login-user">Kullanıcı Adı</label>
+								<input type="text" id="login-user" class="form-control" name="username" autocomplete="username" required>
+							</div>
+							<div class="form-group">
+								<label for="login-pass">Şifre</label>
+								<input type="password" id="login-pass" class="form-control" name="password" autocomplete="current-password" required>
+							</div>
+							<div class="form-group col-lg-12">
+								<button class="btn_one" type="submit">Giriş Yap</button>
+							</div>
+							<p id="cmdLoginOk" class="cmd-form-ok" role="status" hidden>Giriş başarılı! (Demo: bilgiler sunucuya gönderilmez.)</p>
+						</form>
+						<p>Hesabın yok mu? <a href="register.html">Kayıt Ol</a></p>
 					</div>
 				</div><!--- END COL -->	
 			</div><!--- END ROW -->
@@ -285,5 +274,8 @@
 		<script src="assets/js/scripts.js"></script>				
 	<script src="assets/js/cmd-code-bg.js"></script>
 	<script src="assets/js/cmd-progress.js"></script>
+	<script>
+	document.getElementById("cmdLoginForm").addEventListener("submit",function(e){e.preventDefault();var f=e.target;if(!f.checkValidity()){f.reportValidity();return;}document.getElementById("cmdLoginOk").hidden=false;f.reset();});
+	</script>
 </body>
 </html>
