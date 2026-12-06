@@ -664,3 +664,6 @@ section.login_register .register:hover, section.login_register .login:hover { tr
 .register p a, .login p a { color: var(--cmd-accent-light) !important; font-weight: 600; }
 .register .form-group { margin-bottom: 18px; }
 .cmd-hint { display: block; margin-top: 6px; }
+/* Mezun sirket logolari: koyu logolar beyaz gorunsun */
+.partner-logo .partner img { filter: brightness(0) invert(1); opacity: .85; transition: opacity .2s ease, transform .2s ease; }
+.partner-logo .partner a:hover img { opacity: 1; transform: translateY(-4px); }
