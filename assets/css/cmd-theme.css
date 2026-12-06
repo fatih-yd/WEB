@@ -619,3 +619,22 @@ section.cmd-mv, section.cmd-mv:hover { background: #050813 !important; }
   #navigation.cmd-header #main-menu > ul > li { padding: 0 5px; }
   #navigation.cmd-header #main-menu > ul > li > a { padding-left: 4px !important; padding-right: 4px !important; font-size: 13.5px; }
 }
+
+/* Rakamlarla CMD */
+section.cmd-st, section.cmd-st:hover { background: #050813 !important; }
+.top_header_banner:has(+ .cmd-st) { background-color: #050813 !important; }
+.cmd-st-nums { margin-bottom: 32px; }
+.cmd-st-num { background: #0d1530; border: 1px solid var(--cmd-line); border-radius: 18px; padding: 26px; text-align: center; transition: transform .3s, box-shadow .3s, border-color .3s; }
+.cmd-st-num:hover, .cmd-st-card:hover { transform: translateY(-6px); border-color: var(--cmd-accent); box-shadow: 0 14px 30px rgba(124, 58, 237, .26); }
+.cmd-st-num i { color: var(--cmd-accent-light); font-size: 28px; }
+.cmd-st-num b { display: block; color: #fff; font-size: 40px; margin: 8px 0 2px; }
+.cmd-st-num > span { color: var(--cmd-text); }
+.cmd-st-card { height: 100%; background: #0d1530; border: 1px solid var(--cmd-line); border-radius: 20px; padding: 24px; transition: transform .3s, box-shadow .3s, border-color .3s; }
+.cmd-st-card h3 { color: #fff; font-size: 19px; margin-bottom: 16px; text-transform: none; }
+.cmd-st-canvas { position: relative; height: 300px; }
+.cmd-st-data { margin-top: 14px; color: var(--cmd-text); font-size: 14px; }
+.cmd-st-data summary { cursor: pointer; color: var(--cmd-accent-light); }
+.cmd-st-data summary:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.cmd-st-data table { width: 100%; margin-top: 10px; border-collapse: collapse; }
+.cmd-st-data th, .cmd-st-data td { padding: 6px 10px; border-bottom: 1px solid var(--cmd-line); text-align: left; }
+.cmd-st-note { margin-top: 26px; text-align: center; color: #8f9bc4; font-size: 14px; }
