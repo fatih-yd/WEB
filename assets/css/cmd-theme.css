@@ -667,3 +667,12 @@ section.login_register .register:hover, section.login_register .login:hover { tr
 /* Mezun sirket logolari: koyu logolar beyaz gorunsun */
 .partner-logo .partner img { filter: brightness(0) invert(1); opacity: .85; transition: opacity .2s ease, transform .2s ease; }
 .partner-logo .partner a:hover img { opacity: 1; transform: translateY(-4px); }
+
+/* Tablet ve telefonda sosyal medya simgeleri alttaki basliga yapismasin */
+@media (max-width: 991px) {
+  .foot_social { margin-bottom: 30px; overflow: hidden; }
+}
+
+/* Telefon menusu sitenin koyu laciverti ile ayni olsun */
+.sm_menu_outer { background-color: #050813; height: 100vh; }
+.sm_menu_outer.slide .mobile_menu .sub-menu { background-color: #050813; }

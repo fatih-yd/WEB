@@ -9,11 +9,13 @@ Version      : 1.0
 	jQuery(document).on('ready', function(){
 	
 		/*PRELOADER JS*/
-		jQuery(window).on('load',function() {
+		function hidePreloader() {
 		  setTimeout(function(){
-			$('.preloaders').fadeToggle();
+			$('.preloaders').fadeOut();
 			}, 1500);
-		});
+		}
+		// Sayfa zaten yuklendiyse load olayi gelmez, bu yuzden durumu kontrol ediyoruz
+		if (document.readyState === 'complete') { hidePreloader(); } else { jQuery(window).on('load', hidePreloader); }
 		/*END PRELOADER JS*/	
 			
 		/*START MENU JS*/		
