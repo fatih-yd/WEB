@@ -31,26 +31,6 @@ Version      : 1.0
 			});	
 		/*END MENU JS*/
 		
-		/*START VIDEO JS*/
-		$('.video-play').magnificPopup({
-            type: 'iframe'
-        });
-		$('.co-video-play').magnificPopup({
-            type: 'iframe'
-        });
-		/*END VIDEO JS*/	
-
-		/* START VIDEO POPUP JS */
-		$('.magnific_popup').magnificPopup({
-		  disableOn: 700,
-		  type: 'iframe',
-		  mainClass: 'mfp-fade',
-		  removalDelay: 160,
-		  preloader: false,
-		  fixedContentPos: false,
-		  disableOn: 300
-		});			
-
 		/*START PARTNER LOGO*/
 		$('.partner').owlCarousel({
 		  autoPlay: 3000, //Set AutoPlay to 3 seconds

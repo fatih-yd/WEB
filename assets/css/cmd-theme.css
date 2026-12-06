@@ -676,3 +676,8 @@ section.login_register .register:hover, section.login_register .login:hover { tr
 /* Telefon menusu sitenin koyu laciverti ile ayni olsun */
 .sm_menu_outer { background-color: #050813; height: 100vh; }
 .sm_menu_outer.slide .mobile_menu .sub-menu { background-color: #050813; }
+
+/* Kurs kartinda detay sayfasi olan kurslar icin buton */
+.cmd-detail-btn { display: inline-block; margin: 6px 0 14px; padding: 8px 18px; border-radius: 999px; background: #7c3aed; color: #fff !important; font-weight: 600; font-size: 14px; text-decoration: none; transition: transform .25s, box-shadow .25s; }
+.cmd-detail-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(124,58,237,.45); }
+a:not([href]) { cursor: default; }
