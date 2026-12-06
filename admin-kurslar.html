@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<title>Kurslar | CMD Yönetim Paneli</title>
+	<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/all.min.css">
+	<link rel="stylesheet" href="assets/css/fontawesome.min.css">
+	<link rel="stylesheet" href="assets/css/cmd-admin.css">
+</head>
+<body class="cmd-admin" data-page="crs">
+	<header class="ad-top">
+		<a class="ad-brand" href="admin.html">CMD<small>Yönetim Paneli</small></a>
+		<nav aria-label="Üst menü"><a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Siteye Dön</a><a href="admin-giris.html"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Çıkış</a></nav>
+	</header>
+	<div class="ad-wrap">
+		<aside class="ad-side" aria-label="Yönetim menüsü"><a href="admin.html"><i class="fa-solid fa-gauge" aria-hidden="true"></i> Genel Bakış</a><a href="admin-duyurular.html"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Duyurular</a><a href="admin-kurslar.html" class="active" aria-current="page"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Kurslar</a></aside>
+		<main class="ad-main">
+			<h1>Kurslar</h1>
+			<p class="ad-sub">Yeni kurs ekleyin veya mevcut kursları kaldırın.</p>
+			<div class="ad-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Bu panel bir tasarım örneğidir: girilen bilgiler sunucuya gönderilmez, yalnızca bu tarayıcıda saklanır.</div>
+			<div class="ad-card">
+				<h2>Yeni Kurs</h2>
+				<form class="ad-form" id="crsForm" novalidate>
+					<div class="full"><label for="c_title">Kurs adı *</label><input id="c_title" name="title" type="text" required maxlength="120"></div>
+					<div><label for="c_cat">Kategori</label><select id="c_cat" name="cat"><option>Web Geliştirme</option><option>Python ve Veri</option><option>Mobil Uygulama</option><option>Programlama Dilleri</option><option>Gömülü Sistemler</option></select></div>
+					<div><label for="c_price">Fiyat (₺) *</label><input id="c_price" name="price" type="number" min="0" step="10" required></div>
+					<div><label for="c_teacher">Eğitmen *</label><input id="c_teacher" name="teacher" type="text" required></div>
+					<div><label for="c_img">Kapak görseli</label><input id="c_img" type="file" accept="image/*"></div>
+					<div class="full"><label for="c_desc">Açıklama</label><textarea id="c_desc" name="desc"></textarea></div>
+					<div class="full"><button class="ad-btn" type="submit">Kursu Ekle</button></div>
+				</form>
+			</div>
+			<div class="ad-card">
+				<h2>Mevcut Kurslar</h2>
+				<table class="ad-table"><thead><tr><th>Kurs</th><th>Eğitmen</th><th>Fiyat</th><th>İşlem</th></tr></thead><tbody id="crsBody"></tbody></table>
+			</div>
+		</main>
+	</div>
+	<div class="ad-toast" id="adToast" role="status" aria-live="polite"></div>
+	<script src="assets/js/cmd-admin.js"></script>
+</body>
+</html>

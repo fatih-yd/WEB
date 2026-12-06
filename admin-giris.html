@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<title>Yönetici Girişi | CMD Yönetim Paneli</title>
+	<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/all.min.css">
+	<link rel="stylesheet" href="assets/css/fontawesome.min.css">
+	<link rel="stylesheet" href="assets/css/cmd-admin.css">
+</head>
+<body class="cmd-admin" data-page="login">
+	<header class="ad-top">
+		<a class="ad-brand" href="admin.html">CMD<small>Yönetim Paneli</small></a>
+		<nav aria-label="Üst menü"><a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Siteye Dön</a><a href="admin-giris.html"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Çıkış</a></nav>
+	</header>
+	<div class="ad-wrap" style="display:block"><main class="ad-main">
+			<div class="ad-card ad-login">
+				<h1 style="font-size:24px">Yönetici Girişi</h1>
+				<p class="ad-sub">Yönetim paneline erişmek için giriş yapın.</p>
+				<div class="ad-note">Demo: herhangi bir e-posta ve şifre ile giriş yapılabilir.</div>
+				<form class="ad-form" id="loginForm" novalidate style="grid-template-columns:1fr">
+					<div><label for="l_mail">E-posta</label><input id="l_mail" type="email" required autocomplete="username"></div>
+					<div><label for="l_pass">Şifre</label><input id="l_pass" type="password" required autocomplete="current-password"></div>
+					<div><button class="ad-btn" type="submit" style="width:100%">Giriş Yap</button></div>
+				</form>
+			</div>
+		</main></div>
+	<div class="ad-toast" id="adToast" role="status" aria-live="polite"></div>
+	<script src="assets/js/cmd-admin.js"></script>
+</body>
+</html>

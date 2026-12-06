@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<title>Genel Bakış | CMD Yönetim Paneli</title>
+	<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/all.min.css">
+	<link rel="stylesheet" href="assets/css/fontawesome.min.css">
+	<link rel="stylesheet" href="assets/css/cmd-admin.css">
+</head>
+<body class="cmd-admin" data-page="dash">
+	<header class="ad-top">
+		<a class="ad-brand" href="admin.html">CMD<small>Yönetim Paneli</small></a>
+		<nav aria-label="Üst menü"><a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Siteye Dön</a><a href="admin-giris.html"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Çıkış</a></nav>
+	</header>
+	<div class="ad-wrap">
+		<aside class="ad-side" aria-label="Yönetim menüsü"><a href="admin.html" class="active" aria-current="page"><i class="fa-solid fa-gauge" aria-hidden="true"></i> Genel Bakış</a><a href="admin-duyurular.html"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Duyurular</a><a href="admin-kurslar.html"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Kurslar</a></aside>
+		<main class="ad-main">
+			<h1>Genel Bakış</h1>
+			<p class="ad-sub">Sitenin içeriğini buradan yönetebilirsiniz.</p>
+			<div class="ad-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Bu panel bir tasarım örneğidir: girilen bilgiler sunucuya gönderilmez, yalnızca bu tarayıcıda saklanır.</div>
+			<div class="ad-grid">
+				<div class="ad-stat"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i><b id="stAnn">0</b>Yayındaki duyuru</div>
+				<div class="ad-stat"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i><b id="stCrs">0</b>Öne çıkan kurs</div>
+				<div class="ad-stat"><i class="fa-solid fa-users" aria-hidden="true"></i><b>12.480</b>Kayıtlı öğrenci</div>
+				<div class="ad-stat"><i class="fa-solid fa-envelope" aria-hidden="true"></i><b>7</b>Yeni şikayet/öneri</div>
+			</div>
+			<div class="ad-card">
+				<h2>Son Duyurular</h2>
+				<table class="ad-table"><thead><tr><th>Başlık</th><th>Tarih</th><th>Ekler</th></tr></thead><tbody id="annBody"></tbody></table>
+				<p style="margin-top:18px"><a class="ad-btn" href="admin-duyurular.html" style="text-decoration:none;display:inline-block">Yeni Duyuru Ekle</a></p>
+			</div>
+		</main>
+	</div>
+	<div class="ad-toast" id="adToast" role="status" aria-live="polite"></div>
+	<script src="assets/js/cmd-admin.js"></script>
+</body>
+</html>

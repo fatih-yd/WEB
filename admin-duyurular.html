@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<title>Duyurular | CMD Yönetim Paneli</title>
+	<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Orbitron:wght@800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="assets/css/all.min.css">
+	<link rel="stylesheet" href="assets/css/fontawesome.min.css">
+	<link rel="stylesheet" href="assets/css/cmd-admin.css">
+</head>
+<body class="cmd-admin" data-page="ann">
+	<header class="ad-top">
+		<a class="ad-brand" href="admin.html">CMD<small>Yönetim Paneli</small></a>
+		<nav aria-label="Üst menü"><a href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i> Siteye Dön</a><a href="admin-giris.html"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Çıkış</a></nav>
+	</header>
+	<div class="ad-wrap">
+		<aside class="ad-side" aria-label="Yönetim menüsü"><a href="admin.html"><i class="fa-solid fa-gauge" aria-hidden="true"></i> Genel Bakış</a><a href="admin-duyurular.html" class="active" aria-current="page"><i class="fa-solid fa-bullhorn" aria-hidden="true"></i> Duyurular</a><a href="admin-kurslar.html"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Kurslar</a></aside>
+		<main class="ad-main">
+			<h1>Duyurular</h1>
+			<p class="ad-sub">Yeni duyuru ekleyin; metnin yanında PDF, Word belgesi ve resim ekleyebilirsiniz.</p>
+			<div class="ad-note"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Bu panel bir tasarım örneğidir: girilen bilgiler sunucuya gönderilmez, yalnızca bu tarayıcıda saklanır.</div>
+			<div class="ad-card">
+				<h2>Yeni Duyuru</h2>
+				<form class="ad-form" id="annForm" novalidate>
+					<div class="full"><label for="f_title">Başlık *</label><input id="f_title" name="title" type="text" required maxlength="120"></div>
+					<div><label for="f_cat">Kategori</label><select id="f_cat" name="cat"><option>Yeni Kurs</option><option>Etkinlik</option><option>Kampanya</option><option>Eğitmen</option><option>Güncelleme</option><option>Sertifika</option></select></div>
+					<div><label for="f_date">Tarih *</label><input id="f_date" name="date" type="date" required></div>
+					<div class="full"><label for="f_body">İçerik *</label><textarea id="f_body" name="body" required></textarea></div>
+					<div><label for="f_img">Resim</label><input id="f_img" type="file" accept="image/*"><div class="ad-hint">PNG, JPG, GIF veya WebP - en fazla 5 MB</div><div class="ad-err" id="e_img" role="alert"></div></div>
+					<div><label for="f_pdf">PDF belgesi</label><input id="f_pdf" type="file" accept="application/pdf,.pdf"><div class="ad-hint">En fazla 5 MB</div><div class="ad-err" id="e_pdf" role="alert"></div></div>
+					<div class="full"><label for="f_word">Word belgesi</label><input id="f_word" type="file" accept=".doc,.docx,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"><div class="ad-hint">.doc veya .docx - en fazla 5 MB</div><div class="ad-err" id="e_word" role="alert"></div></div>
+					<div class="full"><button class="ad-btn" type="submit">Yayınla</button></div>
+				</form>
+			</div>
+			<div class="ad-card">
+				<h2>Yayındaki Duyurular</h2>
+				<table class="ad-table"><thead><tr><th>Başlık</th><th>Tarih</th><th>Ekler</th><th>İşlem</th></tr></thead><tbody id="annBody"></tbody></table>
+			</div>
+		</main>
+	</div>
+	<div class="ad-toast" id="adToast" role="status" aria-live="polite"></div>
+	<script src="assets/js/cmd-admin.js"></script>
+</body>
+</html>
