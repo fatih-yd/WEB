@@ -64,7 +64,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 /* ================= Koyu lacivert sayfa zemini ================= */
-:root { --cmd-page: #0d1530; --cmd-card: #141d3f; --cmd-line: rgba(167,139,250,.18);
+:root { --cmd-page: #050813; --cmd-card: #141d3f; --cmd-line: rgba(167,139,250,.18);
         --cmd-text: #c5cde6; --cmd-head: #ffffff; }
 html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 body, .top_header_banner { background-color: var(--cmd-page) !important; color: var(--cmd-text); }
@@ -485,7 +485,6 @@ button.cmd-send svg { stroke: #fff; fill: none; stroke-width: 2; }
 section.blog_area_bg:hover, section.blog-page:hover, section.address_area:hover, div.contact_area:hover,
 section.our-event:hover, section.faq_area:hover { background: #050813 !important; }
 .top_header_banner:has(+ .blog_area_bg, + .blog-page, + .address_area, + .our-event, + .faq_area) { background-color: #050813 !important; }
-body:has(.blog_area_bg, .blog-page, .address_area, .our-event, .faq_area) { background-color: #050813 !important; }
 
 /* Ana sayfa: kurs slider'i */
 .home_bg.cmd-hero { height: auto; padding: 60px 0 90px; background: transparent; }
@@ -681,3 +680,8 @@ section.login_register .register:hover, section.login_register .login:hover { tr
 .cmd-detail-btn { display: inline-block; margin: 6px 0 14px; padding: 8px 18px; border-radius: 999px; background: #7c3aed; color: #fff !important; font-weight: 600; font-size: 14px; text-decoration: none; transition: transform .25s, box-shadow .25s; }
 .cmd-detail-btn:hover { transform: translateY(-3px); box-shadow: 0 8px 18px rgba(124,58,237,.45); }
 a:not([href]) { cursor: default; }
+
+/* Bulten bandi sitenin lacivertine uyumlu; yazilan e-posta okunur olsun */
+.newsletter_area { background: #0d1530; }
+.newsletter_area .subscribe__input { background: #141d3f; color: #fff; border: 1px solid var(--cmd-line); }
+.newsletter_area .subscribe__input::placeholder { color: #8f9bc4; }
