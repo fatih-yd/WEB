@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 	<head>
 		<!-- Meta -->
 		<meta charset="utf-8">
 		<meta http-equiv="X-UA-Compatible" content="IE=edge">
 		<meta name="viewport" content="width=device-width, initial-scale=1"> 
 		<!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-		<meta name="description" content="Purdue - Education HTML Template">
+		<meta name="description" content="CodeMasterDers kayıt sayfası">
 		<meta name="keywords" content="theme_ocean, college, course, e-learning, education, high school, kids, learning, online, online courses, school, student, teacher, tutor, university">
 		<meta name="author" content="theme_ocean">
 		<!-- SITE TITLE -->
-		<title>Purdue - Education HTML Template</title>			
+		<title>Kayıt Ol | CodeMasterDers</title>			
 		<!-- Latest Bootstrap min CSS -->
 		<link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">		
 		<!-- Google Font -->
@@ -117,23 +117,7 @@
 				</ul>
 			</div>
 		</div>
-		<!-- END NAVBAR -->	
-							
-		<!-- START SECTION TOP -->
-		<section class="section-top">
-			<div class="container">
-				<div class="col-lg-10 offset-lg-1 text-center">
-					<div class="section-top-title wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.3s" data-wow-offset="0">
-						<h1>Register Page</h1>
-						<ul>
-							<li><a href="index.html">Home</a></li>
-							<li> / Register</li>
-						</ul>
-					</div><!-- //.HERO-TEXT -->
-				</div><!--- END COL -->
-			</div><!--- END CONTAINER -->
-		</section>	
-		<!-- END SECTION TOP -->
+		<!-- END NAVBAR -->
 		</div><!-- END  TOP HEADER CLASS -->
 
 
@@ -143,27 +127,32 @@
 			<div class="row">				
 				<div class="col-lg-6 offset-lg-3 col-xs-12">
 					<div class="register">
-						<h4 class="login_register_title">Create a new account:</h4>
-						<div class="form-group">
-							<label for="">Username</label>
-							<input type="text" id="contact-name" class=" form-control requiredField input-label" name="name">
-						</div>
-						<div class="form-group">
-							<label for="">Full Name</label>
-							<input type="text" id="contact-name" class=" form-control requiredField input-label" name="name">
-						</div>
-						<div class="form-group">
-							<label for="">Email Address</label>
-							<input type="email" id="contact-email" class="form-control requiredField input-label" name="email" >
-						</div>
-						<div class="form-group">
-							<label for="">Password</label>
-							<input type="password" id="contact-email" class="form-control requiredField input-label" name="password" >
-						</div>
-						<div class="form-group col-lg-12">
-							<button class="btn_one" type="submit" name="submit">Signup Now</button>
-						</div>
-						<p>Already have an account? <a href="login.html">Login</a></p>
+						<h4 class="login_register_title">Yeni Hesap Oluştur</h4>
+						<p class="cmd-reg-sub">Kodlamaya ilk adımını at; kurslara hemen katıl.</p>
+						<form id="cmdRegForm" novalidate>
+							<div class="form-group">
+								<label for="reg-user">Kullanıcı Adı</label>
+								<input type="text" id="reg-user" class="form-control input-label" name="username" required autocomplete="username">
+							</div>
+							<div class="form-group">
+								<label for="reg-name">Ad Soyad</label>
+								<input type="text" id="reg-name" class="form-control input-label" name="name" required autocomplete="name">
+							</div>
+							<div class="form-group">
+								<label for="reg-mail">E-posta Adresi</label>
+								<input type="email" id="reg-mail" class="form-control input-label" name="email" required autocomplete="email">
+							</div>
+							<div class="form-group">
+								<label for="reg-pass">Şifre</label>
+								<input type="password" id="reg-pass" class="form-control input-label" name="password" required minlength="6" autocomplete="new-password">
+								<small class="cmd-hint">En az 6 karakter olmalı.</small>
+							</div>
+							<div class="form-group col-lg-12">
+								<button class="btn_one" type="submit">Kayıt Ol</button>
+							</div>
+							<p id="cmdRegOk" class="cmd-form-ok" role="status" hidden>Kaydınız alındı! (Demo: bilgiler sunucuya gönderilmez.)</p>
+						</form>
+						<p>Zaten hesabın var mı? <a href="login.html">Giriş Yap</a></p>
 					</div>
 				</div><!--- END COL -->
 			</div><!--- END ROW -->
@@ -294,5 +283,8 @@
 		<script src="assets/js/scripts.js"></script>				
 	<script src="assets/js/cmd-code-bg.js"></script>
 	<script src="assets/js/cmd-progress.js"></script>
+	<script>
+	document.getElementById("cmdRegForm").addEventListener("submit",function(e){e.preventDefault();var f=e.target;if(!f.checkValidity()){f.reportValidity();return;}document.getElementById("cmdRegOk").hidden=false;f.reset();});
+	</script>
 </body>
 </html>
