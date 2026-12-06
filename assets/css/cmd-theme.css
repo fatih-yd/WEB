@@ -518,3 +518,47 @@ body:has(.blog_area_bg, .blog-page, .address_area, .our-event, .faq_area) { back
   .cmd-slide-img img { height: 260px; }
   .cmd-carousel .carousel-control-prev, .cmd-carousel .carousel-control-next { display: none; }
 }
+
+/* Kurs detay sayfasi */
+section.cmd-cd, section.cmd-cd:hover { background: #050813 !important; }
+.top_header_banner:has(+ .cmd-cd) { background-color: #050813 !important; }
+.cmd-cd-gallery { margin-bottom: 26px; }
+.cmd-cd-gallery > img { width: 100%; max-height: 460px; object-fit: cover; border-radius: 20px; border: 1px solid var(--cmd-line); }
+.cmd-cd-thumbs { display: flex; gap: 12px; margin-top: 12px; }
+.cmd-cd-thumbs button { padding: 0; border: 2px solid transparent; border-radius: 12px; overflow: hidden; background: none; cursor: pointer; width: 96px; height: 68px; opacity: .65; transition: opacity .25s, border-color .25s, transform .25s; }
+.cmd-cd-thumbs button img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cmd-cd-thumbs button:hover, .cmd-cd-thumbs button.active { opacity: 1; border-color: var(--cmd-accent); transform: translateY(-3px); }
+.cmd-cd-thumbs button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.cmd-cd-title { color: #fff; margin: 14px 0 10px; text-transform: none; }
+.cmd-cd-desc { color: var(--cmd-text); font-size: 17px; margin-bottom: 26px; }
+.cmd-cd .course-details-content { background: #0d1530 !important; border: 1px solid var(--cmd-line); border-radius: 18px; padding: 24px; }
+.cmd-cd .nav-tabs { border-bottom: 1px solid var(--cmd-line); }
+.cmd-cd .nav-tabs .nav-link { color: var(--cmd-text); border: 0; background: transparent; font-weight: 600; text-transform: none; }
+.cmd-cd .nav-tabs .nav-link.active { color: #fff; border-bottom: 3px solid var(--cmd-accent); background: transparent; }
+.cmd-cd .overview { padding-top: 22px; color: var(--cmd-text); }
+.cmd-cd .overview h4 { color: #fff; margin-bottom: 14px; }
+.cmd-cd-learn { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px; }
+.cmd-cd-learn li { display: flex; gap: 10px; }
+.cmd-cd-learn .ti-check { color: var(--cmd-accent-light); margin-top: 4px; }
+.cmd-cd-modules { padding-left: 20px; }
+.cmd-cd-modules li { margin-bottom: 14px; }
+.cmd-cd-modules strong { color: #fff; display: block; }
+.cmd-cd-ins img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid var(--cmd-accent); }
+.cmd-cd-ins h4 { margin: 12px 0 2px; }
+.cmd-cd-reviews { list-style: none; padding: 0; }
+.cmd-cd-reviews li { background: #141d3f; border: 1px solid var(--cmd-line); border-radius: 14px; padding: 16px 18px; margin-bottom: 12px; }
+.cmd-cd-reviews strong { color: #fff; margin-right: 10px; }
+.cmd-stars { color: #fbbf24; letter-spacing: 2px; }
+.cmd-cd-card { position: sticky; top: 110px; background: #0d1530; border: 1px solid var(--cmd-line); border-radius: 20px; padding: 28px; transition: transform .3s, box-shadow .3s, border-color .3s; }
+.cmd-cd-card:hover { transform: translateY(-6px); border-color: var(--cmd-accent); box-shadow: 0 16px 34px rgba(124, 58, 237, .28); }
+.cmd-cd-price { display: flex; align-items: baseline; gap: 12px; margin-bottom: 18px; }
+.cmd-cd-price b { color: #fff; font-size: 38px; }
+.cmd-cd-price s { color: #8f9bc4; font-size: 20px; }
+.cmd-cd-facts { list-style: none; padding: 0; margin: 0 0 22px; }
+.cmd-cd-facts li { display: flex; justify-content: space-between; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--cmd-line); color: var(--cmd-text); }
+.cmd-cd-facts li b { color: #fff; text-align: right; }
+.cmd-cd-facts i { color: var(--cmd-accent-light); margin-right: 8px; width: 16px; }
+.cmd-cd-btn { display: block; text-align: center; background: var(--cmd-accent); color: #fff !important; font-weight: 700; padding: 14px; border-radius: 999px; margin-bottom: 12px; transition: transform .25s, box-shadow .25s; }
+.cmd-cd-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(124, 58, 237, .4); }
+.cmd-cd-btn.alt { background: transparent; border: 1px solid var(--cmd-accent); }
+@media (max-width: 767px) { .cmd-cd-learn { grid-template-columns: 1fr; } .cmd-cd-card { position: static; margin-top: 24px; } }
