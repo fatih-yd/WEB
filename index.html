@@ -114,40 +114,93 @@
 		<!-- END NAVBAR -->		
 							
 		<!-- START HOME -->
-		<section  id="home" class="home_bg">	
+		<section id="home" class="home_bg cmd-hero" aria-label="Öne çıkan kurslar">
 			<div class="container">
-				<div class="row">
-					<div class="col-lg-6 col-sm-6 col-xs-12">	
-						<div class="home_content">
-							<h1>Purdue is the best choice for everyone!</h1>
-							<p>It is a long established fact that reader will be distracted readable content of a page when.</p>						
+				<div id="cmdHero" class="carousel slide cmd-carousel" data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="hover">
+					<div class="carousel-indicators">
+					<button type="button" data-bs-target="#cmdHero" data-bs-slide-to="0" class="active" aria-current="true" aria-label="1. kurs: Modern JavaScript: Temelden İleriye"></button>
+					<button type="button" data-bs-target="#cmdHero" data-bs-slide-to="1" class="" aria-label="2. kurs: Python ile Programlamaya Giriş"></button>
+					<button type="button" data-bs-target="#cmdHero" data-bs-slide-to="2" class="" aria-label="3. kurs: Flutter ile Mobil Uygulama Geliştirme"></button>
+					<button type="button" data-bs-target="#cmdHero" data-bs-slide-to="3" class="" aria-label="4. kurs: ESP32 ile IoT Projeleri"></button>
+					</div>
+					<div class="carousel-inner">
+				<div class="carousel-item active">
+					<div class="cmd-slide row align-items-center">
+						<div class="col-lg-6 col-md-12 cmd-slide-text">
+							<span class="cmd-slide-cat">Web Geliştirme</span>
+							<h1><a class="stretched-link" href="single_course.html?kurs=js">Modern JavaScript: Temelden İleriye</a></h1>
+							<p>Değişkenlerden asenkron programlamaya kadar JavaScript'i gerçek projelerle öğren.</p>
+							<ul class="cmd-slide-meta">
+								<li><i class="fa-regular fa-file-lines" aria-hidden="true"></i> 40 Ders</li>
+								<li><i class="fa-regular fa-clock" aria-hidden="true"></i> 18 Saat</li>
+								<li><i class="fa-solid fa-star" aria-hidden="true"></i> 4.8</li>
+							</ul>
+							<div class="cmd-slide-price">₺1.890</div>
 						</div>
-						<div class="home_btn">
-							<a href="course.html" class="cta"><span>Explore Courses</span>
-							  <svg width="13px" height="10px" viewBox="0 0 13 10">
-								<path d="M1,5 L11,5"></path>
-								<polyline points="8 1 12 5 8 9"></polyline>
-							  </svg>
-							</a>
-						</div>		
-					</div><!-- END COL-->
-					<div class="col-lg-6 col-sm-6 col-xs-12">	
-						<div class="home_me_img">
-							<img src="assets/images/all-img/home-image.png" class="img-fluid" alt="" />
-							<div class="home_ps">
-								<img src="assets/images/icon/user2.svg" alt="" />
-								<h2>7500+</h2>
-								<span>Active student</span>
-							</div>
-							<div class="home_ps2">
-								<img src="assets/images/icon/file2.svg" alt="" />
-								<h2>4500+</h2>
-								<span>Online Course</span>
-							</div>
-						</div>		
-					</div><!-- END COL-->
-				</div><!--- END ROW -->			
-			</div><!--- END CONTAINER -->
+						<div class="col-lg-6 col-md-12">
+							<div class="cmd-slide-img"><img src="assets/images/course/2.jpg" alt="Modern JavaScript: Temelden İleriye kursundan bir görsel"></div>
+						</div>
+					</div>
+				</div>
+				<div class="carousel-item">
+					<div class="cmd-slide row align-items-center">
+						<div class="col-lg-6 col-md-12 cmd-slide-text">
+							<span class="cmd-slide-cat">Python ve Veri</span>
+							<h1><a class="stretched-link" href="single_course.html?kurs=python">Python ile Programlamaya Giriş</a></h1>
+							<p>Sıfırdan başla; fonksiyonlardan dosya işlemlerine, küçük projelerle Python'ı kavra.</p>
+							<ul class="cmd-slide-meta">
+								<li><i class="fa-regular fa-file-lines" aria-hidden="true"></i> 30 Ders</li>
+								<li><i class="fa-regular fa-clock" aria-hidden="true"></i> 14 Saat</li>
+								<li><i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</li>
+							</ul>
+							<div class="cmd-slide-price">₺1.290</div>
+						</div>
+						<div class="col-lg-6 col-md-12">
+							<div class="cmd-slide-img"><img src="assets/images/course/3.jpg" alt="Python ile Programlamaya Giriş kursundan bir görsel"></div>
+						</div>
+					</div>
+				</div>
+				<div class="carousel-item">
+					<div class="cmd-slide row align-items-center">
+						<div class="col-lg-6 col-md-12 cmd-slide-text">
+							<span class="cmd-slide-cat">Mobil Uygulama</span>
+							<h1><a class="stretched-link" href="single_course.html?kurs=flutter">Flutter ile Mobil Uygulama Geliştirme</a></h1>
+							<p>Tek kod tabanıyla hem Android hem iOS için şık uygulamalar geliştir.</p>
+							<ul class="cmd-slide-meta">
+								<li><i class="fa-regular fa-file-lines" aria-hidden="true"></i> 38 Ders</li>
+								<li><i class="fa-regular fa-clock" aria-hidden="true"></i> 21 Saat</li>
+								<li><i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</li>
+							</ul>
+							<div class="cmd-slide-price">₺2.390</div>
+						</div>
+						<div class="col-lg-6 col-md-12">
+							<div class="cmd-slide-img"><img src="assets/images/course/5.jpg" alt="Flutter ile Mobil Uygulama Geliştirme kursundan bir görsel"></div>
+						</div>
+					</div>
+				</div>
+				<div class="carousel-item">
+					<div class="cmd-slide row align-items-center">
+						<div class="col-lg-6 col-md-12 cmd-slide-text">
+							<span class="cmd-slide-cat">Gömülü Sistemler</span>
+							<h1><a class="stretched-link" href="single_course.html?kurs=esp32">ESP32 ile IoT Projeleri</a></h1>
+							<p>Wi-Fi ve Bluetooth ile internete bağlı akıllı cihazlar geliştir.</p>
+							<ul class="cmd-slide-meta">
+								<li><i class="fa-regular fa-file-lines" aria-hidden="true"></i> 32 Ders</li>
+								<li><i class="fa-regular fa-clock" aria-hidden="true"></i> 16 Saat</li>
+								<li><i class="fa-solid fa-star" aria-hidden="true"></i> 4.9</li>
+							</ul>
+							<div class="cmd-slide-price">₺1.990</div>
+						</div>
+						<div class="col-lg-6 col-md-12">
+							<div class="cmd-slide-img"><img src="assets/images/course/6.jpg" alt="ESP32 ile IoT Projeleri kursundan bir görsel"></div>
+						</div>
+					</div>
+				</div>
+					</div>
+					<button class="carousel-control-prev" type="button" data-bs-target="#cmdHero" data-bs-slide="prev"><span class="carousel-control-prev-icon" aria-hidden="true"></span><span class="visually-hidden">Önceki kurs</span></button>
+					<button class="carousel-control-next" type="button" data-bs-target="#cmdHero" data-bs-slide="next"><span class="carousel-control-next-icon" aria-hidden="true"></span><span class="visually-hidden">Sonraki kurs</span></button>
+				</div>
+			</div>
 		</section>
 		<!-- END  HOME -->
 	</div>
@@ -780,39 +833,34 @@
 		</div>
 	<!--END COURSE -->	
 
-	<!-- START VIDEO -->
+	<!-- START WHY -->
 	<section class="vid_area section-padding">
-		<div class="container">																
-			<div class="row">
-				<div class="col-lg-6 col-sm-12 col-xs-12 wow fadeInUDown" data-wow-duration="1s" data-wow-delay="0.2s" data-wow-offset="0">
-					<div class="video-area">
-						<a href="https://www.youtube.com/watch?v=RXv_uIN6e-Y" class="magnific_popup video-button"><i class="fa fa-play"></i></a>
-					</div>
-				</div><!--- END COL -->
-				<div class="col-lg-6 col-sm-12 col-xs-12 wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s" data-wow-offset="0">
+		<div class="container">
+			<div class="row justify-content-center">
+				<div class="col-lg-8 col-sm-12 col-xs-12 text-center wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s" data-wow-offset="0">
 					<div class="cp_content">
-						<h4>Best Online Learning Platform</h4>
-						<h2>One Platfrom & Many Courses For You</h2>
-						<p>From blogs to emails to ad copies, auto-generate catchy, original, and high-converting copies in popular tones languages.</p>
-						<ul>
-							<li><span class="ti-check"></span>9/10 Average Satisfaction Rate</li>
-							<li><span class="ti-check"></span>96% Completitation Rate</li>
-							<li><span class="ti-check"></span>Friendly Environment & Expert Teacher</li>
+						<h4>Online Kodlama Akademisi</h4>
+						<h2>Tek Platform, Yüzlerce Ders</h2>
+						<p>Web, Python, mobil, gömülü sistemler ve daha fazlası. Sıfırdan başla, projeler geliştir ve kariyerine kodla yön ver.</p>
+						<ul class="cmd-why-list">
+							<li><span class="ti-check"></span>10 üzerinden 9 ortalama memnuniyet</li>
+							<li><span class="ti-check"></span>%96 kurs tamamlama oranı</li>
+							<li><span class="ti-check"></span>Uzman eğitmenler ve destekleyici topluluk</li>
 						</ul>
 					</div>
 					<div class="cp_btn">
-						<a href="course.html" class="cta"><span>Explore Our Courses</span>
+						<a href="kurslar.html" class="cta"><span>Tüm Kursları Gör</span>
 						  <svg width="13px" height="10px" viewBox="0 0 13 10">
 							<path d="M1,5 L11,5"></path>
 							<polyline points="8 1 12 5 8 9"></polyline>
 						  </svg>
 						</a>
 					</div>
-				</div><!--- END COL -->	
+				</div><!--- END COL -->
 			</div><!--- END ROW -->
 		</div><!--- END CONTAINER -->
 	</section>
-	<!-- END VIDEO -->		
+	<!-- END WHY -->		
 	
 	<!-- START TEAM-->
 	<section class="team_member section-padding">
