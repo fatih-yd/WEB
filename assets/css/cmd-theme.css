@@ -562,3 +562,32 @@ section.cmd-cd, section.cmd-cd:hover { background: #050813 !important; }
 .cmd-cd-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 24px rgba(124, 58, 237, .4); }
 .cmd-cd-btn.alt { background: transparent; border: 1px solid var(--cmd-accent); }
 @media (max-width: 767px) { .cmd-cd-learn { grid-template-columns: 1fr; } .cmd-cd-card { position: static; margin-top: 24px; } }
+
+/* Ana sayfa duyurulari + modal */
+section.cmd-ann-area, section.cmd-ann-area:hover { background: #050813 !important; }
+.cmd-ann-list { display: flex; flex-direction: column; gap: 16px; max-width: 980px; margin: 0 auto 36px; }
+.cmd-ann { display: flex; align-items: center; gap: 22px; background: #0d1530; border: 1px solid var(--cmd-line); border-radius: 18px; padding: 18px 24px; transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease; }
+.cmd-ann:hover { transform: translateY(-6px); border-color: var(--cmd-accent); box-shadow: 0 14px 30px rgba(124, 58, 237, .26); }
+.cmd-ann-date { flex: 0 0 74px; height: 74px; border-radius: 16px; background: var(--cmd-accent); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1.1; }
+.cmd-ann-date b { font-size: 28px; }
+.cmd-ann-date span { font-size: 14px; text-transform: none; }
+.cmd-ann-body { flex: 1; min-width: 0; }
+.cmd-ann-body h3 { color: #fff; font-size: 20px; margin: 6px 0 4px; text-transform: none; }
+.cmd-ann-body p { color: var(--cmd-text); margin: 0; }
+.cmd-ann-cat { display: inline-block; background: rgba(124, 58, 237, .18); color: var(--cmd-accent-light); border: 1px solid var(--cmd-line); padding: 3px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; }
+.cmd-ann-btn { background: var(--cmd-accent); color: #fff !important; border: 0; border-radius: 999px; padding: 10px 22px; font-weight: 700; cursor: pointer; white-space: nowrap; display: inline-block; transition: transform .25s, box-shadow .25s; }
+.cmd-ann-btn:hover { transform: translateY(-3px); box-shadow: 0 10px 22px rgba(124, 58, 237, .4); }
+.cmd-ann-btn.alt { background: transparent; border: 1px solid var(--cmd-accent); }
+.cmd-ann-btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.cmd-modal .modal-content { background: #0d1530; color: var(--cmd-text); border: 1px solid var(--cmd-line); border-radius: 20px; }
+.cmd-modal .modal-header, .cmd-modal .modal-footer { border-color: var(--cmd-line); }
+.cmd-modal .modal-title { color: #fff; font-size: 26px; margin: 8px 0 4px; text-transform: none; }
+.cmd-modal .btn-close { filter: invert(1); opacity: .9; }
+.cmd-ann-img { width: 100%; max-height: 280px; object-fit: cover; border-radius: 14px; margin-bottom: 18px; }
+.cmd-ann-files-title { color: #fff; font-size: 18px; margin-top: 20px; }
+.cmd-ann-files { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.cmd-ann-files a { display: inline-flex; gap: 8px; align-items: center; background: #141d3f; border: 1px solid var(--cmd-line); border-radius: 12px; padding: 8px 14px; color: #fff; }
+.cmd-ann-files a:hover { border-color: var(--cmd-accent); }
+.cmd-ann-files i { color: var(--cmd-accent-light); }
+@media (max-width: 767px) { .cmd-ann { flex-wrap: wrap; } .cmd-ann-btn { width: 100%; text-align: center; } }
+.cmd-more { padding: 14px 40px; font-size: 16px; }
