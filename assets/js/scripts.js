@@ -36,7 +36,6 @@ Version      : 1.0
 		$('.co-video-play').magnificPopup({
             type: 'iframe'
         });
-		$('.product_item').mixItUp();
 		/*END VIDEO JS*/	
 
 		/* START VIDEO POPUP JS */
