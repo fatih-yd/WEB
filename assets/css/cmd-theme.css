@@ -480,3 +480,9 @@ button.cmd-send span { color: #fff !important; background: none !important; text
 button.cmd-send::before, button.cmd-send::after { display: none !important; }
 button.cmd-send svg { stroke: #fff; fill: none; stroke-width: 2; }
 .contact_area .map iframe { margin-left: 0 !important; }
+
+/* Hover'da zemin rengi degismesin; ust (header) alani sayfa zeminiyle ayni ton olsun */
+section.blog_area_bg:hover, section.blog-page:hover, section.address_area:hover, div.contact_area:hover,
+section.our-event:hover, section.faq_area:hover { background: #050813 !important; }
+.top_header_banner:has(+ .blog_area_bg, + .blog-page, + .address_area, + .our-event, + .faq_area) { background-color: #050813 !important; }
+body:has(.blog_area_bg, .blog-page, .address_area, .our-event, .faq_area) { background-color: #050813 !important; }
